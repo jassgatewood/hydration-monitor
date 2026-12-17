@@ -64,4 +64,4 @@ hydration-monitor/
 
 ## Author
 
-Jass Gatewood, B.S.E.C.E., CVT · [jassgatewood.com](https://jassgatewood.com)
+Jass Gatewood, CVT · [jassgatewood.com](https://jassgatewood.com)
