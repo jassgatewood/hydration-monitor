@@ -1,0 +1,48 @@
+# -------------------------
+# Python backend
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.sqlite3
+.env
+venv/
+.venv/
+
+# Logs
+*.log
+
+# -------------------------
+# ESP32 / Arduino / PlatformIO
+# -------------------------
+.pio/
+.vscode/
+build/
+*.bin
+*.elf
+*.map
+
+# Secrets (VERY IMPORTANT)
+secrets.cpp
+wifi_credentials.h
+
+# -------------------------
+# Node / Dashboard (if used)
+# -------------------------
+node_modules/
+dist/
+build/
+
+# -------------------------
+# OS junk files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Editor junk
+# -------------------------
+.idea/
+*.swp
+*.swo
